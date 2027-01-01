@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One icon per package: launchers such as InkOS key names and launches by package. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="boox.shortcuts" android:versionCode="1" android:versionName="1.0">
+    <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="34"/>
+    <application android:label="Library" android:icon="@drawable/library"
+        android:theme="@android:style/Theme.Translucent.NoTitleBar">
+        <activity android:name="boox.shortcuts.Library" android:label="Library" android:icon="@drawable/library"
+            android:exported="true" android:excludeFromRecents="true" android:noHistory="true" android:taskAffinity="">
+            <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+        </activity>
+    </application>
+</manifest>
